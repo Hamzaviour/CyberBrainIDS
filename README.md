@@ -150,9 +150,3 @@ Cyber/
 ├── docs/             # Project documentation (RAG source)
 └── README.md
 ```
-
-## Team
-
-- Aatiqa Sadiq — Backend, Networking & ML
-- Muhammad Shahzad Ali — Cognitive Intelligence & RAG
-- Muhammad Saad Hassan — UI Systems & Orchestration

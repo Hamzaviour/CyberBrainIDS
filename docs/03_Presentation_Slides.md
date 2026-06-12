@@ -15,7 +15,7 @@
 - Muhammad Shahzad Ali — Cognitive Intelligence & RAG
 - Muhammad Saad Hassan — UI Systems & Orchestration
 
-**Institution:** [Your University Name]  
+**Institution:** University of Management and Technology 
 **Date:** June 2026
 
 **Speaker Notes:**
