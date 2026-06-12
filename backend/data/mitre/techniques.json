@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T1110",
+    "name": "Brute Force",
+    "description": "Adversaries may use brute force techniques to gain access to accounts when passwords are unknown or when password hashes are obtained. Common targets include SSH (port 22), RDP (3389), and web login forms. Indicators: high SYN ratio on auth ports, rapid connection attempts from single source.",
+    "mitigations": ["Enable account lockout policies", "Deploy multi-factor authentication", "Rate-limit authentication endpoints", "Monitor failed login attempts"]
+  },
+  {
+    "id": "T1046",
+    "name": "Network Service Discovery",
+    "description": "Adversaries may attempt to get a listing of services running on remote hosts. Techniques include port scanning with tools like Nmap. Indicators: connections to many ports from single source, high port diversity, SYN packets without completing handshakes.",
+    "mitigations": ["Network segmentation", "Firewall rules blocking unauthorized scans", "IDS/IPS signature tuning", "Honeypot deployment"]
+  },
+  {
+    "id": "T1498",
+    "name": "Network Denial of Service",
+    "description": "Adversaries may perform DoS attacks to exhaust network bandwidth or target system resources. Indicators: abnormally high packet rates, bandwidth spikes, SYN flood patterns.",
+    "mitigations": ["Rate limiting at network edge", "DDoS mitigation services", "Traffic filtering and blackholing", "Capacity planning"]
+  },
+  {
+    "id": "T1071",
+    "name": "Application Layer Protocol",
+    "description": "Adversaries may communicate using application layer protocols to avoid detection. C2 traffic often mimics legitimate HTTP/HTTPS/DNS. Indicators: unusual payload sizes, beaconing patterns, connections to rare destinations.",
+    "mitigations": ["SSL/TLS inspection", "DNS filtering", "Egress traffic monitoring", "Application-aware firewall rules"]
+  },
+  {
+    "id": "T1021",
+    "name": "Remote Services",
+    "description": "Adversaries may use valid accounts to log into remote services such as SSH, RDP, VNC. Post-compromise lateral movement indicator.",
+    "mitigations": ["Disable unnecessary remote services", "Use jump hosts/bastions", "Enforce strong authentication", "Session monitoring"]
+  },
+  {
+    "id": "T1190",
+    "name": "Exploit Public-Facing Application",
+    "description": "Adversaries may attempt to exploit weaknesses in Internet-facing applications. Zero-day and known CVE exploitation against web servers, VPNs, and mail servers.",
+    "mitigations": ["Patch management program", "WAF deployment", "Vulnerability scanning", "Principle of least privilege for services"]
+  }
+]

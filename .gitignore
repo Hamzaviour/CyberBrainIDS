@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+backend/.env
+
+# Data & models
+backend/data/chroma/
+backend/data/models/*.pkl
+backend/data/models/*.joblib
+backend/data/nsl_kdd/
+*.pcap
+*.sqlite3
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
